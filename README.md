@@ -35,7 +35,7 @@ Core math foundations: Real analysis (Spivak), Discrete math & proofs (MIT 6.042
 📊 GitHub Stats
 <p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=prehfida8-lab&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" height="165"/> <img src="https://github-readme-streak-stats.herokuapp.com/?user=prehfida8-lab&hide_border=true" alt="GitHub Streak" height="165"/> </p>
 🤝 Let's Connect
-💼 LinkedIn: [Add your LinkedIn URL here]
+💼 LinkedIn: www.linkedin.com/in/preh-fida-099221296
 ✍️ Writing on quant finance & math: thelemmalife
 📫 Reach me at: prehfida8@gmail.com
 <p align="center"><i>Open to remote roles and internships in quant research, data science, or applied ML — always happy to talk numbers, markets, or math.</i></p>
